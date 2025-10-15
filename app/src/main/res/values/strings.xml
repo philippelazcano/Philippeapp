@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PhilippeAPP</string>
+    <string name="email">Correo</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="register">Registrar</string>
+    <string name="recover">Recuperar clave</string>
+    <string name="to_register">Crear cuenta</string>
+    <string name="to_recover">¿Olvidaste tu contraseña?</string>
+    <string name="to_login">¿Ya tienes cuenta? Inicia sesión</string>
+</resources>

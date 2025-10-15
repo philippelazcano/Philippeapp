@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base de la app (válido con material:1.12.0) -->
+    <style name="Theme.PhilippeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+    </style>
+
+    <!-- Tema para la Splash (lo usaremos cuando creemos SplashActivity) -->
+    <style name="Theme.PhilippeApp.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Si el drawable dio problemas, usa el color directo -->
+        <item name="android:windowBackground">@color/splashBg</item>
+        <!-- Disponible desde Android 12; compilas con 34, así que OK -->
+        <item name="android:windowSplashScreenBackground">@color/splashBg</item>
+    </style>
+
+</resources>
